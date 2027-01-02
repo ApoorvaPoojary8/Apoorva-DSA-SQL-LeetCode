@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0001-two-sum) |
+| [0075-sort-colors](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0075-sort-colors) |
 | [0179-largest-number](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0283-move-zeroes) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0075-sort-colors) |
 | [0179-largest-number](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0179-largest-number) |
 ## Hash Table
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0283-move-zeroes) |
 ## Stack
@@ -133,4 +136,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/1201-ugly-number-iii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ApoorvaPoojary8/SQL-50/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
